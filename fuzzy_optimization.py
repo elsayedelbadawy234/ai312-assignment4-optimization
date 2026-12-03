@@ -10,7 +10,7 @@ Algorithms: GA, PSO and ACO_R (continuous ACO), all written from scratch with nu
 Extras    : hold-out evaluation, exact sign-flip permutation tests, population-diversity curves,
             a 6000-evaluation run and a 24-parameter run (output membership functions also tuned).
 
-Requirements: python 3, numpy, matplotlib.     Run:  python fuzzy_optimization_v2.py
+Requirements: python 3, numpy, matplotlib.     Run:  python fuzzy_optimization.py
 Outputs    : cache/ (resume files), results.json, results_table.csv, pvalues.csv,
             figures in ./figs/
 """
